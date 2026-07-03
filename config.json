@@ -1,7 +1,7 @@
 {
   "project_name": "人工測試留證工具PoC",
   "tester_name": "QA",
-  "frontend_url": "http://140.114.72.23",
+  "frontend_url": "",
   "admin_url": "",
   "browser": "chromium",
   "headless": false,
